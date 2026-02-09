@@ -1,7 +1,6 @@
 import express from "express";
-// import asyncHandler from "./middleware/asyncHandler";
-import product from "./model/productSchema";
-import Approuter from "./routes/routes";
+import asyncHandler from "./middleware/asyncHandler.js";
+import Approuter from "./routes/routes.js";
 const app = express();
 
 app.use("/api", Approuter);
